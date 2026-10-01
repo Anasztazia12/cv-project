@@ -369,7 +369,7 @@ h3 {
 .project-card-media {
     border-radius: 12px;
     overflow: hidden;
-    aspect-ratio: 4 / 3;
+    aspect-ratio: 3 / 2;
     background: #ffffff;
     border: 1px solid rgba(67, 67, 68, 0.2);
 }
@@ -951,4 +951,58 @@ h3 {
         font-size: 0.95rem;
         padding: 0.3rem 0.8rem;
     }
+}
+
+/* Business Software: four cards as two rows of two on wide screens */
+@media (min-width: 901px) {
+    .project-grid-two {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Projects: more compact cards */
+.project-grid {
+    max-width: 1060px;
+    margin-left: auto;
+    margin-right: auto;
+    gap: 0.9rem;
+}
+
+.project-grid-two {
+    max-width: 760px;
+}
+
+.project-card {
+    padding: 14px;
+    gap: 12px;
+    border-radius: 16px;
+}
+
+.project-card-body {
+    gap: 8px;
+}
+
+.project-card-body h3 {
+    min-height: 0;
+    font-size: 1.2rem;
+}
+
+.project-status {
+    font-size: 0.72rem;
+}
+
+.project-points {
+    gap: 6px;
+    align-content: start;
+}
+
+.project-points li {
+    font-size: 0.88rem;
+    line-height: 1.45;
+    padding-left: 18px;
+}
+
+.project-points li::before {
+    width: 6px;
+    height: 6px;
 }
