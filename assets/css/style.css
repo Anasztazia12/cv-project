@@ -1006,3 +1006,164 @@ h3 {
     width: 6px;
     height: 6px;
 }
+
+/* ==========================================================================
+   Projects page refresh (scoped to #projects): clean hero with quick links,
+   slim group headers with a count, colour per group, gentle card hover
+   ========================================================================== */
+#projects {
+    --g-web: #0f8f7e;
+    --g-app: #6a3fd1;
+    --g-biz: #b8860b;
+}
+
+.projects-hero-v2 {
+    max-width: 1060px;
+    margin: 1.2rem auto 0.5rem;
+    padding: 2rem 1.5rem 1.6rem;
+    border-radius: 20px;
+    text-align: center;
+    background: rgba(245, 244, 250, 0.94);
+    box-shadow: 0 18px 44px rgba(0, 0, 0, 0.28);
+}
+
+.projects-eyebrow {
+    margin: 0 0 6px;
+    font-size: 0.75rem;
+    font-weight: 800;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--g-web);
+}
+
+.projects-title {
+    margin: 0;
+    font-size: clamp(1.9rem, 4vw, 2.6rem);
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    color: #111827;
+}
+
+.projects-intro {
+    max-width: 640px;
+    margin: 12px auto 0;
+    font-size: 1rem;
+    line-height: 1.6;
+    color: #4b5563;
+}
+
+.projects-stats {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin: 20px 0 0;
+    padding: 0;
+    list-style: none;
+}
+
+.projects-stats a {
+    display: inline-flex;
+    align-items: baseline;
+    gap: 6px;
+    padding: 8px 16px;
+    border-radius: 999px;
+    border: 1px solid rgba(17, 24, 39, 0.12);
+    background: #fff;
+    color: #1f2937;
+    font-size: 0.9rem;
+    text-decoration: none;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.projects-stats a:hover,
+.projects-stats a:focus-visible {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.15);
+}
+
+.projects-stats li:nth-child(1) strong { color: var(--g-web); }
+.projects-stats li:nth-child(2) strong { color: var(--g-app); }
+.projects-stats li:nth-child(3) strong { color: var(--g-biz); }
+
+#projects .project-group-header {
+    max-width: 1060px;
+    margin: 2.6rem auto 1rem;
+    padding: 0 4px;
+    border: none;
+    background: none;
+    text-align: left;
+    scroll-margin-top: 20px;
+}
+
+#projects .project-group-header h3 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 0;
+    padding: 0;
+    background: none;
+    box-shadow: none;
+    font-size: 1.6rem;
+    font-weight: 800;
+    color: #fff;
+    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+}
+
+#projects .project-group-header h3::before {
+    content: "";
+    width: 6px;
+    height: 1.2em;
+    border-radius: 3px;
+    background: var(--g-web);
+}
+
+#projects #web-apps h3::before { background: var(--g-app); }
+#projects #business-software h3::before { background: var(--g-biz); }
+
+.group-count {
+    padding: 2px 10px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.18);
+    font-size: 0.85rem;
+    font-weight: 700;
+    text-shadow: none;
+}
+
+#projects .project-group-header p {
+    margin: 6px 0 0 16px;
+    max-width: 640px;
+    color: rgba(255, 255, 255, 0.85);
+    font-size: 0.95rem;
+    text-shadow: 0 1px 6px rgba(0, 0, 0, 0.6);
+}
+
+/* colour of the small label above each card title follows its group */
+.group-web .project-status { color: var(--g-web); }
+.group-app .project-status { color: var(--g-app); }
+.group-biz .project-status { color: var(--g-biz); }
+
+.group-web .project-card { border-top: 3px solid var(--g-web); }
+.group-app .project-card { border-top: 3px solid var(--g-app); }
+.group-biz .project-card { border-top: 3px solid var(--g-biz); }
+
+#projects .project-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 18px 36px rgba(0, 0, 0, 0.3);
+}
+
+#projects .project-card-media img {
+    transition: transform 0.5s ease;
+}
+
+#projects .project-card:hover .project-card-media img {
+    transform: scale(1.04);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    #projects .project-card:hover,
+    #projects .project-card:hover .project-card-media img,
+    .projects-stats a:hover {
+        transform: none;
+    }
+}
