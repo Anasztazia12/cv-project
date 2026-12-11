@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Anasztazia Karalyos-Kecskes - CV</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Source+Sans+3:wght@400;600;700&display=block" rel="stylesheet">
+<style>
+@page {
+  size: A4;
+  margin: 15mm 0 15mm 0;
+  @bottom-right { content: counter(page) " / " counter(pages); font-family: "Source Sans 3", Arial, sans-serif; font-size: 9pt; color: #9a8f7c; vertical-align: top; padding-top: 4mm; padding-right: 18mm; }
+}
+@page :first { margin-top: 0; }
+:root { --header-bg: #e4edf7; --name: #1f3552; --accent-light: #2563d9; --on-dark: #2a3647; --on-dark-soft: #2a3647; --on-dark-line: #c6d5e8; --accent: #2f6fe0; --ink: #223e63; --mid: #2f6fe0; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+body { font-family: "Source Sans 3", Arial, sans-serif; font-size: 11.5pt; line-height: 1.45; color: #26231f; font-variant-ligatures: none; padding: 0 18mm; }
+a { color: inherit; text-decoration: none; }
+header { margin: 0 -18mm 20pt; padding: 15mm 18mm 12mm; background: var(--header-bg); color: var(--on-dark-soft); border-bottom: 3pt solid var(--accent); }
+h1 { font-family: "Fraunces", Georgia, serif; font-weight: 600; font-size: 31pt; line-height: 1.05; color: var(--name); letter-spacing: 0.2pt; }
+.role { font-size: 14pt; font-weight: 600; color: var(--accent-light); margin-top: 4pt; }
+.contact { display: grid; grid-template-columns: auto auto; justify-content: start; gap: 3pt 34pt; margin-top: 12pt; padding-top: 10pt; border-top: 0.75pt solid var(--on-dark-line); font-size: 10.5pt; color: var(--on-dark); }
+.contact b { font-weight: 600; color: var(--accent-light); }
+section { margin-bottom: 16pt; }
+h2 { font-family: "Fraunces", Georgia, serif; font-weight: 600; font-size: 16.5pt; color: var(--ink); margin-bottom: 8pt; padding-bottom: 5pt; break-after: avoid; break-inside: avoid; background: linear-gradient(var(--accent), var(--accent)) left bottom / 34pt 2.2pt no-repeat; }
+.new-page { break-before: page; }
+.profile p + p { margin-top: 6pt; }
+.skills { columns: 2; column-gap: 20pt; }
+.skills, .job ul { padding-left: 15pt; list-style: disc; }
+.skills li { break-inside: avoid; margin-bottom: 3pt; padding-left: 2pt; }
+.job li { padding-left: 2pt; }
+li::marker { color: var(--accent); }
+.tech { margin-top: 8pt; }
+.tech b { font-weight: 600; color: var(--ink); }
+.nw { white-space: nowrap; }
+.job { break-inside: avoid; margin-bottom: 11pt; }
+.job-head { display: flex; justify-content: space-between; align-items: baseline; gap: 12pt; }
+.job h3 { font-size: 12.5pt; font-weight: 700; color: var(--ink); }
+.dates { font-size: 10.5pt; color: #6f6a64; white-space: nowrap; }
+.org { font-weight: 600; color: #5a554f; font-size: 11pt; }
+.org-link { font-weight: 400; color: var(--mid); }
+.job ul { margin-top: 3pt; }
+.job li { margin-bottom: 1.5pt; }
+.timeline { list-style: none; }
+.keep { break-inside: avoid; }
+.timeline li { display: grid; grid-template-columns: 92pt 1fr; gap: 8pt; margin-bottom: 3pt; break-inside: avoid; }
+.timeline .year { font-weight: 600; color: var(--mid); }
+</style>
+</head>
+<body>
+<header>
+  <h1>Anasztazia Karalyos-Kecskes</h1>
+  <p class="role">Web Application Developer</p>
+  <p class="contact">
+    <span><b>Email:</b> <a href="mailto:kecskes.anasztazia@gmail.com">kecskes.anasztazia@gmail.com</a></span>
+    <span><b>Phone:</b> <a href="tel:+447564040783">+44 7564 040783</a></span>
+    <span><b>GitHub:</b> <a href="https://github.com/Anasztazia12">github.com/Anasztazia12</a></span>
+    <span><b>Portfolio:</b> <a href="https://anasztazia12.github.io/portfolio/">anasztazia12.github.io/portfolio</a></span>
+    <span><b>Projects:</b> <a href="https://www.amethyst-nexalune.co.uk/project">amethyst-nexalune.co.uk/project</a></span>
+  </p>
+</header>
+
+<section class="profile">
+  <h2>Profile</h2>
+  <p>Web Application Developer currently completing a Level 5 Diploma in Web Application Development (expected 2027) and building responsive websites and web apps for clients as a freelancer. My background in healthcare and pharmacy assistance taught me accuracy, responsibility and attention to detail, which are essential in writing reliable code.</p>
+  <p>Working in childcare and studying pedagogy and psychology helped me understand people better, so I focus on building websites and applications that are clear, supportive and easy to use. My sport and personal trainer studies strengthened my discipline, consistency and goal-oriented mindset, which I apply to every development task. I am motivated to combine these experiences into practical, <span class="nw">user-focused</span> web applications as I continue growing in this field.</p>
+</section>
+
+<section>
+  <h2>Key Skills</h2>
+  <ul class="skills">
+    <li>Clean, structured HTML, CSS and JavaScript development</li>
+    <li>Backend development with Python, Django and PostgreSQL</li>
+    <li>Responsive layout creation (Flexbox, modern CSS techniques)</li>
+    <li>UX fundamentals: wireframes, mockups, information architecture</li>
+    <li>Organized workflow and version control (Git)</li>
+    <li>Strong problem-solving and analytical thinking</li>
+    <li>Attention to detail and consistent design</li>
+    <li>Creative approach to visual and interactive elements</li>
+    <li>Fast learning and adaptability</li>
+    <li>Clear communication in English and Hungarian</li>
+  </ul>
+  <p class="tech"><b>Technical skills:</b> HTML5, CSS3, JavaScript (ES6+), jQuery, Bootstrap, Responsive Design, Python, Django, PostgreSQL, REST APIs, Firebase, Git, GitHub, Heroku, Render, Agile, Kanban, UX Design, Wireframing</p>
+</section>
+
+<section class="new-page">
+  <h2>Professional Experience</h2>
+
+  <div class="job">
+    <div class="job-head"><h3>Freelance Web Developer</h3><span class="dates">2026 – Present</span></div>
+    <p class="org">Amethyst Nexalune <span class="org-link">· <a href="https://www.amethyst-nexalune.co.uk/">amethyst-nexalune.co.uk</a></span></p>
+    <ul>
+      <li>Founded and run a freelance web design business, designing and building responsive websites and web apps for clients.</li>
+      <li>Built 27 projects, including client websites, full-stack web apps and business software.</li>
+      <li>Managed projects end-to-end, from requirements to deployment.</li>
+      <li>Delivered bilingual (Hungarian/English) sites and digital business cards.</li>
+    </ul>
+  </div>
+
+  <div class="job">
+    <div class="job-head"><h3>Teaching Assistant</h3><span class="dates">January 2020 – February 2022</span></div>
+    <p class="org">Kompanik Zsofia Ovoda (Nursery)</p>
+    <ul>
+      <li>Assisted teachers with classroom preparation and educational materials.</li>
+      <li>Supported individual students and small groups with learning activities.</li>
+      <li>Maintained constant awareness of child protection and safeguarding policies.</li>
+    </ul>
+  </div>
+
+  <div class="job">
+    <div class="job-head"><h3>Administrator / Document Preparer</h3><span class="dates">October 2017 – August 2018</span></div>
+    <p class="org">Bottomline</p>
+    <ul>
+      <li>Managed and sorted distributed mail efficiently.</li>
+      <li>Filed documents accurately based on client information.</li>
+      <li>Digitized records by scanning and organizing documents.</li>
+    </ul>
+  </div>
+
+  <div class="job">
+    <div class="job-head"><h3>Personal Assistant</h3><span class="dates">June 2014 – October 2016</span></div>
+    <p class="org">Independent Living Alternatives (ILA)</p>
+    <ul>
+      <li>Provided personal care and practical support to clients with various disabilities.</li>
+      <li>Assisted with mobility and encouraged mental and physical activity.</li>
+      <li>Supported clients in social and recreational activities.</li>
+    </ul>
+  </div>
+
+  <div class="job">
+    <div class="job-head"><h3>Stock Audit Assistant / Warehouse Operative</h3><span class="dates">September 2012 – May 2014</span></div>
+    <p class="org">Findel Education Ltd (Enfield, UK)</p>
+    <ul>
+      <li>Conducted stock checks and quality control.</li>
+      <li>Packaged, labeled and shipped customer orders.</li>
+      <li>Collaborated with supervisors and audit teams for daily reporting.</li>
+    </ul>
+  </div>
+
+  <div class="job">
+    <div class="job-head"><h3>Pharmacy Assistant</h3><span class="dates">September 2003 – August 2012</span></div>
+    <p class="org">Pharmacy of Saint Mate (Budapest, Hungary)</p>
+    <ul>
+      <li>Prepared prescriptions accurately and verified dosage.</li>
+      <li>Entered patient data into pharmacy systems.</li>
+      <li>Delivered customer service to patients and healthcare professionals.</li>
+      <li>Compounded personalized medications, including suppositories, creams and liquids in the pharmacy lab.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="keep">
+  <h2>Education</h2>
+  <ul class="timeline">
+    <li><span class="year">2027 (expected)</span><span>Level 5, Web Application Development – South Staffordshire College; Code Institute</span></li>
+    <li><span class="year">2026 (expected)</span><span>Level 4, Lower Back Pain Management – PT Academy</span></li>
+    <li><span class="year">2026 (expected)</span><span>Level 3 Diploma, GP Exercise Referral – PT Academy</span></li>
+    <li><span class="year">2025</span><span>Level 3, Personal Trainer – PT Academy</span></li>
+    <li><span class="year">2025</span><span>Level 2, Gym Instructor – PT Academy</span></li>
+    <li><span class="year">2024</span><span>Level 2, Functional Skills, Maths</span></li>
+    <li><span class="year">2009 – 2011</span><span>Legal Assistant Qualification – Forrai School</span></li>
+    <li><span class="year">2008 – 2009</span><span>Pharmacy Dispenser / Pharmacy Technician Assistant</span></li>
+    <li><span class="year">2003 – 2005</span><span>Pharmacy Assistant Certificate</span></li>
+    <li><span class="year">2003</span><span>Child and Youth Care Worker (Vocational Training)</span></li>
+    <li><span class="year">1997 – 2002</span><span>Ludovika Human and Pedagogy Secondary School (GCSE)</span></li>
+  </ul>
+</section>
+
+<section class="keep">
+  <h2>Qualifications</h2>
+  <ul class="timeline">
+    <li><span class="year">2027 (expected)</span><span>.NET</span></li>
+    <li><span class="year">2027 (expected)</span><span>C#</span></li>
+    <li><span class="year">2026</span><span>Safeguarding in Sport Certificate</span></li>
+    <li><span class="year">2026</span><span>Level 5, Child Psychology and Psychiatry Certificate</span></li>
+    <li><span class="year">2025</span><span>Level 2, Mental Health First Aid and Advocacy in the Workplace</span></li>
+    <li><span class="year">2025</span><span>Statement of Participation, Sport Burnout and Overtraining</span></li>
+    <li><span class="year">2025</span><span>EFSET English Certificate, B2</span></li>
+    <li><span class="year">2025</span><span>Level 1 Diploma, Professional Coaching Certificate</span></li>
+    <li><span class="year">2024</span><span>Level 2 Certificate, Principles of Cyber Security</span></li>
+    <li><span class="year">2001</span><span>Childcare Babysitting Course</span></li>
+  </ul>
+</section>
+</body>
+</html>

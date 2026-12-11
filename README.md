@@ -386,3 +386,18 @@ Tested on: 08/April/2026
 ---
 
 ## Thank you for viewing my project
+
+---
+
+## Updating the CV PDF
+
+The downloadable CV is generated from `cv-source/cv.html`. Edit that file, then run this from the project folder (Git Bash). It needs an internet connection, because the fonts load from Google Fonts:
+
+```bash
+"/c/Program Files/Google/Chrome/Application/chrome.exe" --headless=new --disable-gpu --no-pdf-header-footer --virtual-time-budget=10000 --print-to-pdf="$(pwd -W)/assets/pdf/CV_Anasztazia_Karalyos-Kecskes.pdf" "file:///$(pwd -W | sed 's/ /%20/g')/cv-source/cv.html"
+```
+
+PowerShell:
+
+```powershell
+& "C:\Program Files\Google\Chrome\Application\chrome.exe" --headless=new --disable-gpu --no-pdf-header-footer --virtual-time-budget=10000 --print-to-pdf="$PWD\assets\pdf\CV_Anasztazia_Karalyos-Kecskes.pdf" "$PWD\cv-source\cv.html"
