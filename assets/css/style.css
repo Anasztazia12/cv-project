@@ -1167,3 +1167,118 @@ h3 {
         transform: none;
     }
 }
+
+.gh-feed {
+    max-width: 1060px;
+    margin: 0 auto 2.5rem;
+}
+
+.gh-feed[hidden] {
+    display: none;
+}
+
+#projects .gh-stats {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px 18px;
+}
+
+#projects .gh-stats strong {
+    color: #fff;
+}
+
+.gh-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.gh-repo {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    height: 100%;
+    padding: 18px 20px;
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    background: linear-gradient(135deg, rgba(235, 231, 231, 0.966) 0%, rgba(235, 235, 240, 0.952) 100%);
+    box-shadow: 0 10px 26px rgba(20, 24, 34, 0.16);
+    color: var(--text);
+    text-decoration: none;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.gh-repo:hover,
+.gh-repo:focus-visible {
+    color: var(--text);
+    transform: translateY(-3px);
+    box-shadow: 0 14px 30px rgba(20, 24, 34, 0.22);
+}
+
+.gh-name {
+    color: var(--accent);
+    font-weight: 700;
+    font-size: 1.05rem;
+}
+
+.gh-desc {
+    color: var(--muted);
+    font-size: 0.93rem;
+    line-height: 1.5;
+}
+
+.gh-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px 14px;
+    margin-top: auto;
+    padding-top: 4px;
+    color: var(--muted);
+    font-size: 0.85rem;
+}
+
+.gh-lang {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.gh-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+}
+
+.gh-all {
+    display: inline-block;
+    margin: 16px 0 0 4px;
+    color: #fff;
+    font-weight: 700;
+    text-shadow: 0 1px 6px rgba(0, 0, 0, 0.6);
+}
+
+.gh-all:hover,
+.gh-all:focus-visible {
+    color: #fff;
+    text-decoration-thickness: 2px;
+}
+
+@media (max-width: 640px) {
+    .gh-list {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .gh-repo {
+        transition: none;
+    }
+
+    .gh-repo:hover,
+    .gh-repo:focus-visible {
+        transform: none;
+    }
+}
